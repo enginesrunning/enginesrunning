@@ -93,8 +93,8 @@ function banner(name, theme) {
     `.n${i + 1}{animation-name:n${i + 1}}@keyframes n${i + 1}{0%,${to - 2}%{fill:${c.node}}${to}%{fill:${c.net}}${Math.min(to + 14, 99)}%,100%{fill:${c.node}}}`).join("");
 
   const bus = [1, -1].map(busPath);
-  const past = [config.past?.label, config.past?.detail].filter(Boolean).join(", ");
-  const present = [config.present?.label, config.present?.detail].filter(Boolean).join(", ");
+  // The part up to the first colon is drawn in the signal colour, the rest in the network colour.
+  const [, lead, rest] = (config.caption ?? "").match(/^([^:]*:?)(.*)$/s);
   const title = `${name}. ${config.headline}`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" role="img" aria-label="${esc(title)}">
@@ -118,8 +118,7 @@ ${nodeCss}
 <g stroke="${c.net}" stroke-width="3">${edgePulses}</g>
 </g>
 <g fill="${c.node}" stroke="${c.net}" stroke-width="2.5">${nodes}</g>
-<text x="4" y="376" font-size="24" font-weight="600" fill="${c.signal}">${esc(past)}</text>
-<text x="996" y="376" font-size="24" font-weight="600" text-anchor="end" fill="${c.net}">${esc(present)}</text>
+<text x="500" y="374" font-size="${fit(config.caption ?? "", 32)}" font-weight="600" text-anchor="middle" fill="${c.net}"><tspan fill="${c.signal}">${esc(lead)}</tspan>${esc(rest)}</text>
 </svg>
 `;
 }
