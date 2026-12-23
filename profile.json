@@ -1,14 +1,14 @@
 {
   "name": "",
   "headline": "Software engineer moving from automotive into AI",
-  "intro": "I worked in automotive software for 1 year and 4 months, integrating software drivers. Now I build and train neural networks.",
+  "intro": "**Open to work:** AI / ML engineering and deep learning roles.",
   "past": { "label": "Automotive software", "detail": "1 yr 4 mos" },
   "present": { "label": "Deep learning", "detail": "now" },
   "experience": [
     {
       "role": "AI and deep learning",
       "where": "",
-      "when": "Now",
+      "when": "Sep 2026 to now",
       "details": ["Building and training neural networks"]
     },
     {
@@ -20,10 +20,10 @@
   ],
   "stack": {
     "AI": [],
-    "Languages": [],
+    "Languages": ["Python", "C#", "JavaScript", "Kotlin"],
     "Automotive": []
   },
-  "featured": [],
+  "featured": ["Abyssal_LLM", "MusikaLSTM", "WeatherForecast", "NETSpace"],
   "maxProjects": 4,
   "links": {
     "LinkedIn": "",
