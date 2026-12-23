@@ -2,10 +2,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Gabriel-Cristinel Stan. Software engineer moving from automotive into AI" src="assets/banner-light.svg" width="100%">
+  <img alt="Gabriel-Cristinel Stan. AI Engineer" src="assets/banner-light.svg" width="100%">
 </picture>
-
-**Open to work:** AI / ML engineering and deep learning roles.
 
 ### Experience
 
