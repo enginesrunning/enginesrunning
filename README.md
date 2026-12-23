@@ -5,11 +5,11 @@
   <img alt="Gabriel-Cristinel Stan. Software engineer moving from automotive into AI" src="assets/banner-light.svg" width="100%">
 </picture>
 
-I worked in automotive software for 1 year and 4 months, integrating software drivers. Now I build and train neural networks.
+**Open to work:** AI / ML engineering and deep learning roles.
 
 ### Experience
 
-**AI and deep learning** · 3 months -> now
+**AI and deep learning** · Sep 2026 to now
 
 - Building and training neural networks
 
@@ -21,11 +21,15 @@ I worked in automotive software for 1 year and 4 months, integrating software dr
 
 <table>
 <tr>
-<td width="50%" valign="top"><b><a href="https://github.com/enginesrunning/WeatherForecast">WeatherForecast</a></b><br>WeatherForecast is an educational game designed to teach players about the conditions of the atmosphere.<br><sub>C#</sub></td>
+<td width="50%" valign="top"><b><a href="https://github.com/enginesrunning/Abyssal_LLM">Abyssal_LLM</a></b><br>Bachelor's Degree project. RAG-based LLM system with neural network in graph representation<br><sub>JavaScript</sub></td>
 <td width="50%" valign="top"><b><a href="https://github.com/enginesrunning/MusikaLSTM">MusikaLSTM</a></b><br>Music generation tool using LSTM to create notes according to creativity<br><sub>Python</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b><a href="https://github.com/enginesrunning/Abyssal_LLM">Abyssal_LLM</a></b><br>Bachelor's Degree project. RAG-based LLM system with neural network in graph representation<br><sub>JavaScript</sub></td>
+<td width="50%" valign="top"><b><a href="https://github.com/enginesrunning/WeatherForecast">WeatherForecast</a></b><br>WeatherForecast is an educational game designed to teach players about the conditions of the atmosphere.<br><sub>C#</sub></td>
 <td width="50%" valign="top"><b><a href="https://github.com/enginesrunning/NETSpace">NETSpace</a></b><br>kotlin based apk whatsapp p2p lookalike<br><sub>Kotlin</sub></td>
 </tr>
 </table>
+
+### Tools
+
+- **Languages:** `Python` `C#` `JavaScript` `Kotlin`
