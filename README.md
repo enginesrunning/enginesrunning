@@ -9,7 +9,7 @@ I worked in automotive software for 1 year and 4 months, integrating software dr
 
 ### Experience
 
-**AI and deep learning** · Now
+**AI and deep learning** · 3 months -> now
 
 - Building and training neural networks
 
